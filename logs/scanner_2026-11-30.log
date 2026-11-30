@@ -16,3 +16,9 @@
 2026-11-30 00:09:25 [INFO] scanner -    ├─ Último alerta há 310.7 minutos
 2026-11-30 00:09:25 [INFO] scanner -    ├─ Tempo mínimo: 1800 minutos
 2026-11-30 00:09:25 [INFO] scanner -    └─ Próximo permitido em: 1489.3 minutos
+2026-11-30 14:53:09 [INFO] scanner - ============================================================
+2026-11-30 14:53:09 [INFO] scanner - 🚀 SCANNER INICIADO
+2026-11-30 14:53:09 [INFO] scanner - 📅 Data/Hora: 30/11/2026 14:53:09
+2026-11-30 14:53:09 [INFO] scanner - 📂 Log: logs/scanner_2026-11-30.log
+2026-11-30 14:53:09 [INFO] scanner - ============================================================
+2026-11-30 14:53:09 [INFO] scanner - 📝 PAPER MODE ATIVO - Apenas registro e análise
