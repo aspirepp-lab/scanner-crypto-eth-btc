@@ -1,0 +1,7 @@
+2026-12-02 02:45:24 [INFO] scanner - ============================================================
+2026-12-02 02:45:24 [INFO] scanner - 🚀 SCANNER INICIADO
+2026-12-02 02:45:24 [INFO] scanner - 📅 Data/Hora: 02/12/2026 02:45:24
+2026-12-02 02:45:24 [INFO] scanner - 📂 Log: logs/scanner_2026-12-02.log
+2026-12-02 02:45:24 [INFO] scanner - ============================================================
+2026-12-02 02:45:24 [INFO] scanner - 📝 PAPER MODE ATIVO - Apenas registro e análise
+2026-12-02 02:45:25 [WARNING] root - Falha CoinGecko (macro): Expecting value: line 1 column 1 (char 0)
