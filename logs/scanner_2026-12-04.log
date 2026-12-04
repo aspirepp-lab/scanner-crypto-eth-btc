@@ -15,3 +15,20 @@
 2026-12-04 12:20:48 [INFO] scanner - ✅ Throttle OK [BTC/USDT]: Pode enviar
 2026-12-04 12:20:49 [INFO] scanner - 📝 Sinal no ledger: 20261204_122049_233863 - BTC/USDT
 2026-12-04 12:20:49 [INFO] scanner - 📨 Alerta enviado | ID Ledger: 20261204_122049_233863
+2026-12-04 19:39:33 [INFO] scanner - ============================================================
+2026-12-04 19:39:33 [INFO] scanner - 🚀 SCANNER INICIADO
+2026-12-04 19:39:33 [INFO] scanner - 📅 Data/Hora: 04/12/2026 19:39:33
+2026-12-04 19:39:33 [INFO] scanner - 📂 Log: logs/scanner_2026-12-04.log
+2026-12-04 19:39:33 [INFO] scanner - ============================================================
+2026-12-04 19:39:33 [INFO] scanner - 📝 PAPER MODE ATIVO - Apenas registro e análise
+2026-12-04 19:39:36 [WARNING] root - Bloco de componentes falhou: cannot unpack non-iterable int object
+2026-12-04 19:39:36 [INFO] scanner - ✅ Validações OK [BTC/USDT]: Score=7.3, R:R=2.08
+2026-12-04 19:39:36 [INFO] scanner - ⏸️  Throttle ativo [BTC/USDT]:
+2026-12-04 19:39:36 [INFO] scanner -    ├─ Último alerta há 438.8 minutos
+2026-12-04 19:39:36 [INFO] scanner -    ├─ Tempo mínimo: 1800 minutos
+2026-12-04 19:39:36 [INFO] scanner -    └─ Próximo permitido em: 1361.2 minutos
+2026-12-04 19:39:38 [WARNING] root - Bloco de componentes falhou: cannot unpack non-iterable int object
+2026-12-04 19:39:38 [INFO] scanner - ✅ Validações OK [ETH/USDT]: Score=7.3, R:R=2.00
+2026-12-04 19:39:38 [INFO] scanner - ✅ Throttle OK [ETH/USDT]: Pode enviar
+2026-12-04 19:39:39 [INFO] scanner - 📝 Sinal no ledger: 20261204_193939_514597 - ETH/USDT
+2026-12-04 19:39:39 [INFO] scanner - 📨 Alerta enviado | ID Ledger: 20261204_193939_514597
