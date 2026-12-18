@@ -82,3 +82,19 @@
 2026-12-17 18:38:46 [INFO] scanner -    ├─ Último alerta há 1748.2 minutos
 2026-12-17 18:38:46 [INFO] scanner -    ├─ Tempo mínimo: 1800 minutos
 2026-12-17 18:38:46 [INFO] scanner -    └─ Próximo permitido em: 51.8 minutos
+2026-12-17 21:59:21 [INFO] scanner - ============================================================
+2026-12-17 21:59:21 [INFO] scanner - 🚀 SCANNER INICIADO
+2026-12-17 21:59:21 [INFO] scanner - 📅 Data/Hora: 17/12/2026 21:59:21
+2026-12-17 21:59:21 [INFO] scanner - 📂 Log: logs/scanner_2026-12-17.log
+2026-12-17 21:59:21 [INFO] scanner - ============================================================
+2026-12-17 21:59:21 [INFO] scanner - 📝 PAPER MODE ATIVO - Apenas registro e análise
+2026-12-17 21:59:24 [WARNING] root - Bloco de componentes falhou: cannot unpack non-iterable int object
+2026-12-17 21:59:24 [INFO] scanner - ✅ Validações OK [BTC/USDT]: Score=7.3, R:R=2.08
+2026-12-17 21:59:24 [INFO] scanner - ✅ Throttle OK [BTC/USDT]: Pode enviar
+2026-12-17 21:59:25 [INFO] scanner - 📝 Sinal no ledger: 20261217_215925_344727 - BTC/USDT
+2026-12-17 21:59:25 [INFO] scanner - 📨 Alerta enviado | ID Ledger: 20261217_215925_344727
+2026-12-17 21:59:27 [WARNING] root - Bloco de componentes falhou: cannot unpack non-iterable int object
+2026-12-17 21:59:27 [INFO] scanner - ✅ Validações OK [ETH/USDT]: Score=7.8, R:R=2.00
+2026-12-17 21:59:27 [INFO] scanner - ✅ Throttle OK [ETH/USDT]: Pode enviar
+2026-12-17 21:59:27 [INFO] scanner - 📝 Sinal no ledger: 20261217_215927_925871 - ETH/USDT
+2026-12-17 21:59:27 [INFO] scanner - 📨 Alerta enviado | ID Ledger: 20261217_215927_925871
