@@ -21,3 +21,9 @@
 2026-12-20 17:12:41 [INFO] scanner - ✅ Throttle OK [BTC/USDT]: Pode enviar
 2026-12-20 17:12:45 [INFO] scanner - 📝 Sinal no ledger: 20261220_171245_299986 - BTC/USDT
 2026-12-20 17:12:45 [INFO] scanner - 📨 Alerta enviado | ID Ledger: 20261220_171245_299986
+2026-12-20 20:32:43 [INFO] scanner - ============================================================
+2026-12-20 20:32:43 [INFO] scanner - 🚀 SCANNER INICIADO
+2026-12-20 20:32:43 [INFO] scanner - 📅 Data/Hora: 20/12/2026 20:32:43
+2026-12-20 20:32:43 [INFO] scanner - 📂 Log: logs/scanner_2026-12-20.log
+2026-12-20 20:32:43 [INFO] scanner - ============================================================
+2026-12-20 20:32:43 [INFO] scanner - 📝 PAPER MODE ATIVO - Apenas registro e análise
