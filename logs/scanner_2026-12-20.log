@@ -27,3 +27,14 @@
 2026-12-20 20:32:43 [INFO] scanner - 📂 Log: logs/scanner_2026-12-20.log
 2026-12-20 20:32:43 [INFO] scanner - ============================================================
 2026-12-20 20:32:43 [INFO] scanner - 📝 PAPER MODE ATIVO - Apenas registro e análise
+2026-12-20 23:39:45 [INFO] scanner - ============================================================
+2026-12-20 23:39:45 [INFO] scanner - 🚀 SCANNER INICIADO
+2026-12-20 23:39:45 [INFO] scanner - 📅 Data/Hora: 20/12/2026 23:39:45
+2026-12-20 23:39:45 [INFO] scanner - 📂 Log: logs/scanner_2026-12-20.log
+2026-12-20 23:39:45 [INFO] scanner - ============================================================
+2026-12-20 23:39:45 [INFO] scanner - 📝 PAPER MODE ATIVO - Apenas registro e análise
+2026-12-20 23:39:50 [WARNING] root - Bloco de componentes falhou: cannot unpack non-iterable int object
+2026-12-20 23:39:50 [INFO] scanner - ✅ Validações OK [ETH/USDT]: Score=7.3, R:R=2.00
+2026-12-20 23:39:50 [INFO] scanner - ✅ Throttle OK [ETH/USDT]: Pode enviar
+2026-12-20 23:39:51 [INFO] scanner - 📝 Sinal no ledger: 20261220_233951_302265 - ETH/USDT
+2026-12-20 23:39:51 [INFO] scanner - 📨 Alerta enviado | ID Ledger: 20261220_233951_302265
