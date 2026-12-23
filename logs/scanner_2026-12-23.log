@@ -28,3 +28,27 @@
 2026-12-23 16:24:35 [INFO] scanner -    ├─ Último alerta há 1160.0 minutos
 2026-12-23 16:24:35 [INFO] scanner -    ├─ Tempo mínimo: 1800 minutos
 2026-12-23 16:24:35 [INFO] scanner -    └─ Próximo permitido em: 640.0 minutos
+2026-12-23 20:47:12 [INFO] scanner - ============================================================
+2026-12-23 20:47:12 [INFO] scanner - 🚀 SCANNER INICIADO
+2026-12-23 20:47:12 [INFO] scanner - 📅 Data/Hora: 23/12/2026 20:47:12
+2026-12-23 20:47:12 [INFO] scanner - 📂 Log: logs/scanner_2026-12-23.log
+2026-12-23 20:47:12 [INFO] scanner - ============================================================
+2026-12-23 20:47:12 [INFO] scanner - 📝 PAPER MODE ATIVO - Apenas registro e análise
+2026-12-23 20:47:15 [WARNING] root - Bloco de componentes falhou: cannot unpack non-iterable int object
+2026-12-23 20:47:15 [INFO] scanner - ✅ Validações OK [BTC/USDT]: Score=7.3, R:R=2.08
+2026-12-23 20:47:15 [INFO] scanner - ⏸️  Throttle ativo [BTC/USDT]:
+2026-12-23 20:47:15 [INFO] scanner -    ├─ Último alerta há 1422.6 minutos
+2026-12-23 20:47:15 [INFO] scanner -    ├─ Tempo mínimo: 1800 minutos
+2026-12-23 20:47:15 [INFO] scanner -    └─ Próximo permitido em: 377.4 minutos
+2026-12-23 20:47:17 [WARNING] root - Bloco de componentes falhou: cannot unpack non-iterable int object
+2026-12-23 20:47:17 [INFO] scanner - ✅ Validações OK [ETH/USDT]: Score=8.8, R:R=2.00
+2026-12-23 20:47:17 [INFO] scanner - ⏸️  Throttle ativo [ETH/USDT]:
+2026-12-23 20:47:17 [INFO] scanner -    ├─ Último alerta há 1672.0 minutos
+2026-12-23 20:47:17 [INFO] scanner -    ├─ Tempo mínimo: 1800 minutos
+2026-12-23 20:47:17 [INFO] scanner -    └─ Próximo permitido em: 128.0 minutos
+2026-12-23 20:47:17 [WARNING] root - Bloco de componentes falhou: cannot unpack non-iterable int object
+2026-12-23 20:47:17 [INFO] scanner - ✅ Validações OK [ETH/USDT]: Score=7.3, R:R=2.00
+2026-12-23 20:47:17 [INFO] scanner - ⏸️  Throttle ativo [ETH/USDT]:
+2026-12-23 20:47:17 [INFO] scanner -    ├─ Último alerta há 1672.0 minutos
+2026-12-23 20:47:17 [INFO] scanner -    ├─ Tempo mínimo: 1800 minutos
+2026-12-23 20:47:17 [INFO] scanner -    └─ Próximo permitido em: 128.0 minutos
