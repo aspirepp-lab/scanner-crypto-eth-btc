@@ -7,3 +7,27 @@
 2027-01-01 11:14:08 [WARNING] root - Bloco de componentes falhou: cannot unpack non-iterable int object
 2027-01-01 11:14:08 [INFO] scanner - ✅ Validações OK [ETH/USDT]: Score=7.3, R:R=2.00
 2027-01-01 11:14:08 [INFO] scanner - ✅ Throttle OK [ETH/USDT]: Pode enviar
+2027-01-01 18:20:19 [INFO] scanner - ============================================================
+2027-01-01 18:20:19 [INFO] scanner - 🚀 SCANNER INICIADO
+2027-01-01 18:20:19 [INFO] scanner - 📅 Data/Hora: 01/01/2027 18:20:19
+2027-01-01 18:20:19 [INFO] scanner - 📂 Log: logs/scanner_2027-01-01.log
+2027-01-01 18:20:19 [INFO] scanner - ============================================================
+2027-01-01 18:20:19 [INFO] scanner - 📝 PAPER MODE ATIVO - Apenas registro e análise
+2027-01-01 18:20:24 [WARNING] root - Bloco de componentes falhou: cannot unpack non-iterable int object
+2027-01-01 18:20:24 [INFO] scanner - ✅ Validações OK [BTC/USDT]: Score=7.3, R:R=2.08
+2027-01-01 18:20:24 [INFO] scanner - ⏸️  Throttle ativo [BTC/USDT]:
+2027-01-01 18:20:24 [INFO] scanner -    ├─ Último alerta há 1478.7 minutos
+2027-01-01 18:20:24 [INFO] scanner -    ├─ Tempo mínimo: 1800 minutos
+2027-01-01 18:20:24 [INFO] scanner -    └─ Próximo permitido em: 321.3 minutos
+2027-01-01 18:20:24 [WARNING] root - Bloco de componentes falhou: cannot unpack non-iterable int object
+2027-01-01 18:20:24 [INFO] scanner - ✅ Validações OK [BTC/USDT]: Score=7.3, R:R=2.08
+2027-01-01 18:20:24 [INFO] scanner - ⏸️  Throttle ativo [BTC/USDT]:
+2027-01-01 18:20:24 [INFO] scanner -    ├─ Último alerta há 1478.7 minutos
+2027-01-01 18:20:24 [INFO] scanner -    ├─ Tempo mínimo: 1800 minutos
+2027-01-01 18:20:24 [INFO] scanner -    └─ Próximo permitido em: 321.3 minutos
+2027-01-01 18:20:26 [WARNING] root - Bloco de componentes falhou: cannot unpack non-iterable int object
+2027-01-01 18:20:26 [INFO] scanner - ✅ Validações OK [ETH/USDT]: Score=7.3, R:R=2.00
+2027-01-01 18:20:26 [INFO] scanner - ⏸️  Throttle ativo [ETH/USDT]:
+2027-01-01 18:20:26 [INFO] scanner -    ├─ Último alerta há 426.3 minutos
+2027-01-01 18:20:26 [INFO] scanner -    ├─ Tempo mínimo: 1800 minutos
+2027-01-01 18:20:26 [INFO] scanner -    └─ Próximo permitido em: 1373.7 minutos
