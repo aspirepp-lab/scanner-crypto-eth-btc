@@ -1,0 +1,9 @@
+2027-01-01 11:14:03 [INFO] scanner - ============================================================
+2027-01-01 11:14:03 [INFO] scanner - 🚀 SCANNER INICIADO
+2027-01-01 11:14:03 [INFO] scanner - 📅 Data/Hora: 01/01/2027 11:14:03
+2027-01-01 11:14:03 [INFO] scanner - 📂 Log: logs/scanner_2027-01-01.log
+2027-01-01 11:14:03 [INFO] scanner - ============================================================
+2027-01-01 11:14:03 [INFO] scanner - 📝 PAPER MODE ATIVO - Apenas registro e análise
+2027-01-01 11:14:08 [WARNING] root - Bloco de componentes falhou: cannot unpack non-iterable int object
+2027-01-01 11:14:08 [INFO] scanner - ✅ Validações OK [ETH/USDT]: Score=7.3, R:R=2.00
+2027-01-01 11:14:08 [INFO] scanner - ✅ Throttle OK [ETH/USDT]: Pode enviar
